@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duskwater — One Evening on Lake Miren</title>
+<meta name="description" content="A quiet fishing game about one evening: cast into the gold, read the float, ride the tension, and see what the lake was worth.">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0a1120;
+    height: 100%;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  canvas {
+    display: block;
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: auto;
+    aspect-ratio: 16 / 9;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.65);
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<!-- Hold SPACE to charge a cast, release in the gold, hook on the true
+     bite, and keep the tension green. Keys 1/2/3 change spot, L opens
+     the catch log, B the tackle shop, S sells the bucket, M mutes. -->
+<canvas id="lake" width="1280" height="720" aria-label="Duskwater fishing game"></canvas>
+<noscript><p style="color:#f4ecd9">Duskwater needs JavaScript to fish.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
